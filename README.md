@@ -125,6 +125,7 @@ This repo merges and extends:
 - [Capterra](https://www.capterra.com/) — B2B software discovery
 - [Alternativeto](https://alternativeto.net/) — get discovered as an alternative
 - [SaaSHub](https://www.saashub.com/) — community-driven SaaS directory
+- [Tool Index](https://toolindex.net/) — directory of AI tools, SaaS and developer software
 - [Toolify.ai](https://www.toolify.ai/) — AI tool directories (important for 2026)
 - [There's An AI For That](https://theresanaiforthat.com/) — AI tool discovery
 - [Futurepedia](https://www.futurepedia.io/) — AI tools directory
