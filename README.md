@@ -124,6 +124,7 @@ This repo merges and extends:
 - [G2](https://www.g2.com/) — reviews and discoverability for B2B software
 - [Capterra](https://www.capterra.com/) — B2B software discovery
 - [Alternativeto](https://alternativeto.net/) — get discovered as an alternative
+- [Altworthy](https://altworthy.com/submit) — list independent software for free where people compare alternatives to Big Tech apps
 - [SaaSHub](https://www.saashub.com/) — community-driven SaaS directory
 - [Toolify.ai](https://www.toolify.ai/) — AI tool directories (important for 2026)
 - [There's An AI For That](https://theresanaiforthat.com/) — AI tool discovery
